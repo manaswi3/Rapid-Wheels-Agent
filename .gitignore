@@ -1,0 +1,6 @@
+.env
+__pycache__
+
+report.json
+register.json
+actions_log.txt

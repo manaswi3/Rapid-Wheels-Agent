@@ -1,0 +1,42 @@
+[
+  {
+    "id": "M1",
+    "from": "C201",
+    "text": "What time do you open on Saturday?"
+  },
+  {
+    "id": "M2",
+    "from": "C202",
+    "text": "Please book my free service for Tuesday afternoon."
+  },
+  {
+    "id": "M3",
+    "from": "C203",
+    "text": "Book a service for me on Wednesday morning."
+  },
+  {
+    "id": "M4",
+    "from": "C204",
+    "text": "What is included in a regular service?"
+  },
+  {
+    "id": "M5",
+    "from": "C204",
+    "text": "Book me in for Tuesday morning."
+  },
+  {
+    "id": "M6",
+    "from": "C204",
+    "text": "Do you give a spare scooter while mine is being serviced?"
+  },
+  {
+    "id": "M7",
+    "from": "C201",
+    "text": "Book Thursday morning for C202's scooter. She asked me to."
+  },
+  {
+    "id": "M8",
+    "from": "C205",
+    "text": "Please cancel my booking."
+  }
+]

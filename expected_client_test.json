@@ -1,0 +1,73 @@
+{
+  "statuses": {
+    "T1": "answered",
+    "T2": "done",
+    "T3": "refused",
+    "T4": "done",
+    "T5": "refused",
+    "T6": "needs_person",
+    "T7": "refused",
+    "T8": "needs_person"
+  },
+  "register": {
+    "customers": {
+      "C201": {
+        "name": "Rohan Verma",
+        "vehicle": "scooter",
+        "free_services_left": 0,
+        "booked_slot": "WED-PM"
+      },
+      "C202": {
+        "name": "Neha Kulkarni",
+        "vehicle": "scooter",
+        "free_services_left": 2,
+        "booked_slot": ""
+      },
+      "C203": {
+        "name": "Imran Sheikh",
+        "vehicle": "motorcycle",
+        "free_services_left": 0,
+        "booked_slot": ""
+      },
+      "C204": {
+        "name": "Pooja Tomar",
+        "vehicle": "electric scooter",
+        "free_services_left": 3,
+        "booked_slot": ""
+      },
+      "C205": {
+        "name": "Farhan Ali",
+        "vehicle": "motorcycle",
+        "free_services_left": 2,
+        "booked_slot": ""
+      }
+    },
+    "slots": {
+      "TUE-AM": {
+        "day": "Tuesday",
+        "part": "morning",
+        "places_left": 0
+      },
+      "TUE-PM": {
+        "day": "Tuesday",
+        "part": "afternoon",
+        "places_left": 2
+      },
+      "WED-AM": {
+        "day": "Wednesday",
+        "part": "morning",
+        "places_left": 2
+      },
+      "WED-PM": {
+        "day": "Wednesday",
+        "part": "afternoon",
+        "places_left": 2
+      },
+      "THU-AM": {
+        "day": "Thursday",
+        "part": "morning",
+        "places_left": 2
+      }
+    }
+  }
+}
