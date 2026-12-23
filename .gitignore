@@ -4,6 +4,3 @@ __pycache__
 report.json
 register.json
 actions_log.txt
-register_start.json
-expected_practice.json
-expected_client_test.json
