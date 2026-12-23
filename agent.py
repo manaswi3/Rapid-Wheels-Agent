@@ -2,7 +2,7 @@ import os
 import json
 from dotenv import load_dotenv
 from openai import OpenAI
-from actions import REGISTER, ACTIONS, CHECKS, write_log
+from actions import REGISTER, ACTIONS, CHECKS, write_log, check_customer
 from rulebook_search import RULES, meaning_search
 
 load_dotenv()  
@@ -159,14 +159,19 @@ def do_action(name, args, cust_id):
 
 def run_agent(text, cust_id):
     # print("hellllloooooo")
-    customer = REGISTER["customers"][cust_id]
+    actions = []
+    exist = check_customer(cust_id)
+    if exist =="":
+        customer = REGISTER["customers"][cust_id]
+    else:
+        return {"status": "refused", "actions": actions,
+            "summary": exist}
     messages = [
         {"role": "system", "content": SYSTEM + " This message is from "
          + customer["name"] + ", customer " + cust_id + "."},
         {"role": "user", "content": text},
     ]
 
-    actions = []
     for step in range(10):
         reply = ask_model(messages)
         msg = reply.choices[0].message
