@@ -105,9 +105,9 @@ Practice inbox, three runs:
 Client test, run once (copied exactly as printed):
 
 ```
-Statuses right: _8_ of 8
-Wrong changes in the register: _0_
-Expected changes not made: _0_
+Statuses right: 8 of 8
+Wrong changes in the register: 0
+Expected changes not made: 0
 ```
 
 ## What it cannot do yet
