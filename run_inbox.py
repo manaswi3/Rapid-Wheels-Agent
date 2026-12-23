@@ -4,8 +4,8 @@ from actions import reset_all
 from agent import run_agent
 
 WAIT = 6     # seconds of rest between messages
-INBOX = json.load(open("inbox_practice.json", encoding="utf-8"))
-# INBOX = json.load(open("inbox_client_test.json", encoding="utf-8"))
+# INBOX = json.load(open("inbox_practice.json", encoding="utf-8"))
+INBOX = json.load(open("inbox_client_test.json", encoding="utf-8"))
 
 reset_all()     # every run starts from the same register and an empty waiting list
 rows = []
